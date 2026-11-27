@@ -1,0 +1,266 @@
+{
+ "p-mesa-nebulizadora": {
+  "dir": "fotos",
+  "w": 1400,
+  "h": 841,
+  "single": "p-mesa-nebulizadora.jpg"
+ },
+ "p-vasca-base-cesto": {
+  "dir": "fotos",
+  "w": 1400,
+  "h": 803,
+  "single": "p-vasca-base-cesto.jpg"
+ },
+ "p-vasca-pilar": {
+  "dir": "fotos",
+  "w": 1400,
+  "h": 839,
+  "single": "p-vasca-pilar.jpg"
+ },
+ "p-gondola-hortifruti": {
+  "dir": "fotos",
+  "w": 1400,
+  "h": 842,
+  "single": "p-gondola-hortifruti.jpg"
+ },
+ "p-expositor-bananas": {
+  "dir": "fotos",
+  "w": 1400,
+  "h": 861,
+  "single": "p-expositor-bananas.jpg"
+ },
+ "p-hortifruti-central": {
+  "dir": "fotos",
+  "w": 1400,
+  "h": 843,
+  "single": "p-hortifruti-central.jpg"
+ },
+ "p-banca-central": {
+  "dir": "fotos",
+  "w": 1400,
+  "h": 857,
+  "single": "p-banca-central.jpg"
+ },
+ "p-expositor-flv-parede": {
+  "dir": "fotos",
+  "w": 1400,
+  "h": 844,
+  "single": "p-expositor-flv-parede.jpg"
+ },
+ "p-vasca-central": {
+  "dir": "fotos",
+  "w": 1313,
+  "h": 878,
+  "single": "p-vasca-central.jpg"
+ },
+ "p-expositor-flores": {
+  "dir": "fotos",
+  "w": 1400,
+  "h": 843,
+  "single": "p-expositor-flores.jpg"
+ },
+ "p-pao-autosservico": {
+  "dir": "fotos",
+  "w": 1400,
+  "h": 843,
+  "single": "p-pao-autosservico.jpg"
+ },
+ "p-paes-embalados": {
+  "dir": "fotos",
+  "w": 1400,
+  "h": 846,
+  "single": "p-paes-embalados.jpg"
+ },
+ "p-mesa-bolos": {
+  "dir": "fotos",
+  "w": 1400,
+  "h": 847,
+  "single": "p-mesa-bolos.jpg"
+ },
+ "p-mesa-aquecida": {
+  "dir": "fotos",
+  "w": 1400,
+  "h": 806,
+  "single": "p-mesa-aquecida.jpg"
+ },
+ "p-pao-cuba": {
+  "dir": "fotos",
+  "w": 1400,
+  "h": 824,
+  "single": "p-pao-cuba.jpg"
+ },
+ "p-pao-cuba-alto": {
+  "dir": "fotos",
+  "w": 1400,
+  "h": 840,
+  "single": "p-pao-cuba-alto.jpg"
+ },
+ "p-expositor-padaria": {
+  "dir": "fotos",
+  "w": 1400,
+  "h": 879,
+  "single": "p-expositor-padaria.jpg"
+ },
+ "p-expositor-adega": {
+  "dir": "fotos",
+  "w": 1400,
+  "h": 843,
+  "single": "p-expositor-adega.jpg"
+ },
+ "p-expositor-ovos": {
+  "dir": "fotos",
+  "w": 1400,
+  "h": 786,
+  "single": "p-expositor-ovos.jpg"
+ },
+ "p-expositor-salmourados": {
+  "dir": "fotos",
+  "w": 1400,
+  "h": 856,
+  "single": "p-expositor-salmourados.jpg"
+ },
+ "p-expositor-pilar": {
+  "dir": "fotos",
+  "w": 1310,
+  "h": 918,
+  "single": "p-expositor-pilar.jpg"
+ },
+ "p-balcao-atendimento": {
+  "dir": "fotos",
+  "w": 1400,
+  "h": 851,
+  "single": "p-balcao-atendimento.jpg"
+ },
+ "p-balcao-recepcao": {
+  "dir": "fotos",
+  "w": 1400,
+  "h": 843,
+  "single": "p-balcao-recepcao.jpg"
+ },
+ "p-balcao-cadastro": {
+  "dir": "fotos",
+  "w": 1400,
+  "h": 875,
+  "single": "p-balcao-cadastro.jpg"
+ },
+ "p-guarda-volumes": {
+  "dir": "fotos",
+  "w": 1400,
+  "h": 774,
+  "single": "p-guarda-volumes.jpg"
+ },
+ "p-confinados": {
+  "dir": "fotos",
+  "w": 1400,
+  "h": 859,
+  "single": "p-confinados.jpg"
+ },
+ "p-baia-trabalho": {
+  "dir": "fotos",
+  "w": 1400,
+  "h": 891,
+  "single": "p-baia-trabalho.jpg"
+ },
+ "p-display-deca": {
+  "dir": "fotos",
+  "w": 1400,
+  "h": 841,
+  "single": "p-display-deca.jpg"
+ },
+ "p-display-docol": {
+  "dir": "fotos",
+  "w": 1400,
+  "h": 850,
+  "single": "p-display-docol.jpg"
+ },
+ "p-display-lorenzetti": {
+  "dir": "fotos",
+  "w": 1400,
+  "h": 868,
+  "single": "p-display-lorenzetti.jpg"
+ },
+ "p-display-amanco": {
+  "dir": "fotos",
+  "w": 1400,
+  "h": 859,
+  "single": "p-display-amanco.jpg"
+ },
+ "p-display-cordon-bleu": {
+  "dir": "fotos",
+  "w": 1400,
+  "h": 855,
+  "single": "p-display-cordon-bleu.jpg"
+ },
+ "story-explodida": {
+  "dir": "fotos",
+  "w": 1400,
+  "h": 752,
+  "single": "story-explodida.jpg"
+ },
+ "story-explodida-2": {
+  "dir": "fotos",
+  "w": 1400,
+  "h": 805,
+  "single": "story-explodida-2.jpg"
+ },
+ "render-central": {
+  "dir": "fotos",
+  "w": 1358,
+  "h": 1073,
+  "single": "render-central.jpg"
+ },
+ "render-escalonado": {
+  "dir": "fotos",
+  "w": 792,
+  "h": 1213,
+  "single": "render-escalonado.jpg"
+ },
+ "render-estrutura": {
+  "dir": "fotos",
+  "w": 932,
+  "h": 604,
+  "single": "render-estrutura.jpg"
+ },
+ "render-loja": {
+  "dir": "fotos",
+  "w": 2000,
+  "h": 971,
+  "single": "render-loja.jpg"
+ },
+ "render-loja-alto": {
+  "dir": "fotos",
+  "w": 1600,
+  "h": 1134,
+  "single": "render-loja-alto.jpg"
+ },
+ "real-fabrica": {
+  "dir": "fotos",
+  "w": 1600,
+  "h": 900,
+  "single": "real-fabrica.jpg"
+ },
+ "real-fabrica-lateral": {
+  "dir": "fotos",
+  "w": 900,
+  "h": 1600,
+  "single": "real-fabrica-lateral.jpg"
+ },
+ "real-portas": {
+  "dir": "fotos",
+  "w": 1600,
+  "h": 900,
+  "single": "real-portas.jpg"
+ },
+ "real-detalhe": {
+  "dir": "fotos",
+  "w": 1600,
+  "h": 900,
+  "single": "real-detalhe.jpg"
+ },
+ "real-entrega": {
+  "dir": "fotos",
+  "w": 1600,
+  "h": 1200,
+  "single": "real-entrega.jpg"
+ }
+}
