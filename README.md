@@ -2,7 +2,7 @@
 
 Site da **Mobile Expositores — Do projeto à realidade**: projeto 3D e fabricação de expositores e mobiliário para supermercados e lojas (hortifrúti, padaria, adega, balcões, guarda-volumes e displays de marca). Estático (HTML, CSS e JavaScript puros, sem dependências), no mesmo modelo dos sites da Inplak e da Provarejo.
 
-> **Só no computador.** Este site ainda não foi enviado ao GitHub. Para ver: `npm run dev` e abra `http://localhost:8090` (ou a porta configurada em `PORT`).
+> **No ar:** https://inplaklayouts-alt.github.io/site-da-mobile/ (GitHub Pages, publicado a cada envio para `main`). No computador: `npm run dev` e abra `http://localhost:8090` (ou a porta configurada em `PORT`).
 
 ---
 
@@ -21,7 +21,7 @@ Site da **Mobile Expositores — Do projeto à realidade**: projeto 3D e fabrica
   - **Plano de corte:** uma fresa CNC recorta as peças de um módulo de gôndola numa chapa de MDF de 2750 × 1840 mm, com o aproveitamento da chapa, enquanto as etapas do processo acendem ao lado.
   - **Detalhes:** a borda do cabeçalho é uma fita de borda de madeira que avança com a rolagem; cartões de projeto inclinam em 3D e mostram os eixos vermelho/verde/azul do SketchUp; o mostruário de materiais gira as amostras.
   - Quem ativa "reduzir movimento" no aparelho vê o site sem animações.
-- **Identidade:** cores do cartão de visita, marrom (`#4b2c1f`), caramelo do "EXPOSITORES" (`#dfae7e`), verde da folha (`#39b04a`) e madeira; veio de madeira gerado em código; fontes Outfit e Figtree.
+- **Identidade:** cores do cartão de visita em tons foscos: marrom (`#4a3428`), caramelo do "EXPOSITORES" (`#dfae7e`) e verde da folha (`#3fa34d`), mais um **marrom claro "argila"** (`#c8916d`, com os tons `#ddb294`, `#f2e3d6` e `#fbf5ef`) com linhas finas horizontais, como um laminado. A argila aparece na faixa de materiais, no cartão "Mande a planta", na faixa final, nas portas de transição, nos ícones, etiquetas e filetes; a versão clarinha fica no fundo dos projetos e do configurador. Os fundos são lisos: o veio de madeira (gerado em código) fica só nos móveis 3D e nas amostras. Fontes Outfit e Figtree.
 - **Formulário de orçamento** com tipo de móvel, quantidade, prazo e anexos, consentimento LGPD e anti-spam. Envia pelo e-mail ou pelo WhatsApp do cliente enquanto não houver servidor; com o Apps Script ou com PHP, envia com anexos.
 - **SEO:** título, descrição e imagem de compartilhamento em todas as páginas, dados estruturados (LocalBusiness, Service, FAQPage, BreadcrumbList, BlogPosting), sitemap e favicon com a folha do logo.
 
@@ -53,7 +53,7 @@ Os cadernos têm o cabeçalho e o carimbo de projeto; os recortes do site mostra
 4. **Números da empresa** (`stats` em `site.mjs`): vazios, a faixa de números fica escondida.
 5. **Política de privacidade:** revisão pelo jurídico ou contador.
 6. **Formulário completo:** ativar o Apps Script ([passo a passo](apps-script/LEIA-ME.md)) ou hospedar com PHP.
-7. **Publicação:** quando quiser colocar no ar, criar o repositório e o GitHub Pages (como foi feito com a Provarejo) ou usar a hospedagem com PHP.
+7. **Domínio próprio:** o site está no GitHub Pages; para usar `www.mobileexpositores.com.br`, apontar o domínio e configurar em *Settings → Pages*, ou usar a hospedagem com PHP.
 
 ---
 

@@ -25,7 +25,7 @@ ${pageHero({
   crumbs,
   actions: quoteActions({}),
 })}
-<section class="section">
+<section class="section section--clay">
   <div class="container">
     <div class="filters" data-filters role="toolbar" aria-label="Filtrar projetos por setor">
       <button class="filter is-active" type="button" data-filter="todos" aria-pressed="true">Todos <span>${projects.length}</span></button>

@@ -108,7 +108,7 @@ function configuratorTeaser() {
 
 function projectsSection() {
   return `
-<section class="section section--paper" id="projetos" aria-labelledby="projetos-titulo">
+<section class="section section--clay" id="projetos" aria-labelledby="projetos-titulo">
   <div class="container">
     <div class="split-head">
       ${sectionHead({ eyebrow: 'Projetos', title: 'Cada móvel tem o seu caderno.', id: 'projetos-titulo' })}

@@ -5,20 +5,30 @@
    ========================================================= */
 
 :root {
-  --brown-950: #1c100a;
-  --brown-900: #2b1911;
-  --brown-800: #3b2317;
-  --brown-700: #4b2c1f;
-  --brown-600: #6a4430;
+  --brown-950: #241812;
+  --brown-900: #2f2119;
+  --brown-800: #3d2c22;
+  --brown-700: #4a3428;
+  --brown-600: #6b4d3b;
   --tan: #dfae7e;
   --tan-600: #c8935f;
-  --tan-700: #a8743f;
+  --tan-700: #8b5d43;
   --tan-200: #f3dfc8;
-  --leaf: #39b04a;
-  --leaf-700: #258436;
+  --leaf: #3fa34d;
+  --leaf-700: #2e8a3c;
   --wood: #b07f52;
-  --paper: #f8f3ec;
-  --paper-2: #efe5d7;
+  --paper: #f7efe7;
+  /* Marrom claro fosco (argila), tirado do laminado de referência, e seus tons */
+  --clay: #c8916d;
+  --clay-300: #ddb294;
+  --clay-100: #f2e3d6;
+  --clay-50: #fbf5ef;
+  --mocha: #8b5d43;
+  --cocoa: #4a3428;
+  /* Linhas finas horizontais, como no laminado */
+  --lines: repeating-linear-gradient(180deg, rgba(74, 52, 40, 0.09) 0 1px, transparent 1px 4px);
+  --lines-soft: repeating-linear-gradient(180deg, rgba(139, 93, 67, 0.05) 0 1px, transparent 1px 5px);
+  --paper-2: #ecdccd;
   --white: #fff;
   --ink: #2a1a12;
   --muted: #6e5b4d;
@@ -30,8 +40,8 @@
   --font-body: 'Figtree', 'Segoe UI', system-ui, sans-serif;
   --radius: 14px;
   --radius-sm: 9px;
-  --shadow: 0 18px 40px -22px rgba(43, 25, 17, 0.45);
-  --shadow-lg: 0 30px 70px -30px rgba(28, 16, 10, 0.6);
+  --shadow: 0 14px 32px -24px rgba(74, 52, 40, 0.4);
+  --shadow-lg: 0 24px 54px -32px rgba(47, 33, 25, 0.5);
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
   --ease-hinge: cubic-bezier(0.65, 0, 0.35, 1);
   --header-h: 76px;
@@ -4481,6 +4491,324 @@ textarea.field__input {
     height: 80px;
     margin-top: -40px;
   }
+}
+
+/* =========================================================
+   Paleta fosca: fundos lisos (sem veio de madeira) e marrom claro (argila)
+   em faixas, cartões e detalhes. A madeira fica só nos móveis 3D e nas amostras.
+   ========================================================= */
+
+/* Fundos escuros lisos e foscos */
+.section--dark {
+  background: var(--cocoa);
+}
+
+.section--dark::before,
+.help-card::before,
+.cta-band__veneer {
+  display: none;
+}
+
+.site-header {
+  background: var(--brown-900);
+  backdrop-filter: none;
+}
+
+.site-header__edge {
+  background: rgba(221, 178, 148, 0.14);
+}
+
+.site-header__edge span {
+  background-color: var(--clay);
+  background-image: var(--lines);
+}
+
+.hero {
+  background: linear-gradient(165deg, #3b2b22 0%, var(--brown-900) 72%);
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  right: -6%;
+  top: 8%;
+  width: 62%;
+  height: 84%;
+  background: radial-gradient(closest-side, rgba(200, 145, 109, 0.18), transparent);
+  z-index: -1;
+  pointer-events: none;
+}
+
+.hero__grain {
+  background-image: linear-gradient(rgba(221, 178, 148, 0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(221, 178, 148, 0.05) 1px, transparent 1px);
+  background-size: 48px 48px;
+  opacity: 1;
+}
+
+.hero__title em {
+  color: var(--clay-300);
+}
+
+.hero__lead,
+.page-hero__lead {
+  color: rgba(242, 227, 214, 0.86);
+}
+
+/* Topo das páginas internas: marrom médio fosco com as linhas finas do laminado */
+.page-hero {
+  background: #5a4033;
+}
+
+.page-hero__grain {
+  background-image: var(--lines);
+  background-size: auto;
+  opacity: 0.9;
+  mask-image: linear-gradient(90deg, #000 0%, transparent 80%);
+}
+
+.page-hero__sheet figcaption,
+.breadcrumbs li:not(:last-child)::after {
+  color: var(--clay-300);
+}
+
+.eyebrow {
+  color: var(--mocha);
+}
+
+.eyebrow--light,
+.section-head--light .eyebrow {
+  color: var(--clay-300);
+}
+
+/* Faixa de materiais em argila, logo abaixo do topo */
+.swatches {
+  background-color: var(--clay);
+  background-image: var(--lines);
+  color: var(--brown-900);
+  border-top: 0;
+}
+
+.swatches__title {
+  color: var(--brown-900);
+}
+
+.swatch {
+  font-weight: 500;
+}
+
+.swatch__chip {
+  box-shadow: 0 0 0 2px rgba(251, 245, 239, 0.75), 0 5px 10px -5px rgba(47, 33, 25, 0.55);
+}
+
+/* Seções claras: papel quente e argila clarinha com linhas */
+.section--paper {
+  background: var(--clay-50);
+}
+
+.section--clay {
+  background-color: var(--clay-100);
+  background-image: var(--lines-soft);
+}
+
+/* Cartões: ícones em argila no lugar do marrom escuro */
+.service-card__icon {
+  background: var(--clay);
+  color: var(--brown-900);
+}
+
+.nav__sub-icon,
+.contact-list__icon,
+.diff__icon,
+.faq__icon {
+  background: var(--clay-100);
+  color: var(--mocha);
+}
+
+.faq__item[open] .faq__icon {
+  background: var(--clay);
+  color: var(--brown-900);
+}
+
+.faq__item[open] {
+  border-color: var(--clay-300);
+}
+
+.diff:hover {
+  background: var(--clay-50);
+}
+
+.diff__num {
+  color: var(--clay-100);
+}
+
+.value__icon,
+.article__cta-icon {
+  background: var(--clay);
+  color: var(--brown-900);
+}
+
+.project-card__tag {
+  background: var(--clay);
+  color: var(--brown-900);
+}
+
+.project-card__btn:hover {
+  border-color: var(--clay-300);
+}
+
+.project-card__meta,
+.story-card__client,
+.post-card__meta {
+  color: var(--mocha);
+}
+
+.filter span {
+  background: var(--clay-100);
+}
+
+.filter.is-active {
+  background: var(--cocoa);
+  border-color: var(--cocoa);
+}
+
+.filter.is-active span {
+  background: var(--clay);
+  color: var(--brown-900);
+}
+
+.scope::before {
+  background: var(--clay);
+  background-image: none;
+}
+
+.scope__num {
+  color: var(--mocha);
+}
+
+.svc-intro__card {
+  background: var(--cocoa);
+}
+
+.caderno__step.is-active .caderno__num {
+  background: var(--clay);
+  color: var(--brown-900);
+}
+
+.caderno__num {
+  background: var(--clay-100);
+  color: var(--mocha);
+}
+
+.caderno__paper {
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.04), 0 22px 40px -28px rgba(74, 52, 40, 0.55);
+}
+
+/* Cartão de ajuda e faixa final em argila com linhas finas */
+.help-card,
+.cta-band {
+  background-color: var(--clay);
+  background-image: var(--lines);
+  color: var(--brown-900);
+}
+
+.help-card h3,
+.help-card__title,
+.cta-band__title {
+  color: var(--brown-900);
+}
+
+.help-card__icon {
+  background: var(--brown-900);
+  color: var(--clay-300);
+}
+
+.cta-band__kicker {
+  color: var(--brown-800);
+}
+
+.cta-band__text p:last-child {
+  color: rgba(47, 33, 25, 0.82);
+}
+
+.cta-band .btn--light {
+  --bg: var(--brown-900);
+  --fg: var(--white);
+}
+
+/* Plano de corte e configurador sobre marrom fosco */
+.cutplan__board {
+  background: rgba(0, 0, 0, 0.14);
+  border-color: rgba(221, 178, 148, 0.22);
+}
+
+.cutplan__step.is-active {
+  background: rgba(221, 178, 148, 0.1);
+}
+
+.cfg {
+  background-color: var(--clay-100);
+  background-image: var(--lines-soft);
+}
+
+.cfg__viewport {
+  background: linear-gradient(180deg, #4f392d 0%, var(--brown-800) 100%);
+}
+
+.cfg__type-card {
+  background: var(--clay-50);
+}
+
+.cfg__pill input:checked + span {
+  background: var(--cocoa);
+  border-color: var(--cocoa);
+}
+
+.cfg__table thead th {
+  background: var(--cocoa);
+  color: var(--clay-100);
+}
+
+.cfg__table tbody tr:nth-child(even),
+.cfg__totals div {
+  background: var(--clay-50);
+}
+
+/* Rodapé fosco com filete de argila */
+.site-footer {
+  background: #2a1d16;
+}
+
+.site-footer__veneer {
+  height: 8px;
+  background-color: var(--clay);
+  background-image: var(--lines);
+  background-size: auto;
+  box-shadow: inset 0 -2px 0 var(--leaf);
+}
+
+.site-footer__title,
+.site-footer__social a {
+  color: var(--clay-300);
+}
+
+.status-page__code {
+  color: var(--clay);
+}
+
+/* Abertura e portas de transição */
+.pl-on .intro {
+  background: var(--brown-900);
+}
+
+.doors__leaf {
+  background-color: var(--clay);
+  background-image: var(--lines), linear-gradient(90deg, rgba(47, 33, 25, 0.1), transparent 22%, transparent 78%, rgba(47, 33, 25, 0.12));
+  background-size: auto, 100% 100%;
+  box-shadow: inset 0 0 0 10px rgba(74, 52, 40, 0.3), inset 0 0 0 11px rgba(255, 255, 255, 0.22);
+}
+
+.doors__leaf--r {
+  background-position: 0 0, 0 0;
 }
 
 /* ---------- Menos movimento ---------- */
